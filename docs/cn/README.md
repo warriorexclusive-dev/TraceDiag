@@ -79,19 +79,19 @@ dotnet build TraceDiag.slnx -c Release
 dotnet test TraceDiag.slnx -c Release
 ```
 
-**416 次测试运行**（`net48` 上 268 次 WinForms/核心测试，`net48` 与 `net10.0` 上各 74 次控制台测试）覆盖数据包大小调度器、节点统计、ICMP 响应映射、配置、日志记录、界面状态保存、全部六种语言的本地化、控制台参数解析、输出格式、诊断模块，以及使用 ICMP、DNS 和日志器测试替身完成 `TraceDiagnosticsService` 的完整流程。
+**420 次测试运行**（`net48` 上 272 次 WinForms/核心测试，`net48` 与 `net10.0` 上各 74 次控制台测试）覆盖数据包大小调度器、节点统计、ICMP 响应映射、配置、日志记录、界面状态保存、全部六种语言的本地化、控制台参数解析、输出格式、诊断模块，以及使用 ICMP、DNS 和日志器测试替身完成 `TraceDiagnosticsService` 的完整流程。
 
 ## 现成构建版本
 
-最新版本：[TraceDiag 1.9.11](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.11)（预发布，7 个安装包）。
+最新版本：[TraceDiag 1.9.12](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.12)（预发布，7 个安装包）。
 
-- [TraceDiag-1.9.11-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x86.msi)
-- [TraceDiag-1.9.11-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x64.msi)
-- [tracediag_1.9.11_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_amd64.deb)
-- [tracediag_1.9.11_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_arm64.deb)
-- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-install.zip)
-- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-x64.tar.gz)
-- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-arm64.tar.gz)
+- [TraceDiag-1.9.12-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x86.msi)
+- [TraceDiag-1.9.12-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x64.msi)
+- [tracediag_1.9.12_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_amd64.deb)
+- [tracediag_1.9.12_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_arm64.deb)
+- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-install.zip)
+- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-x64.tar.gz)
+- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-arm64.tar.gz)
 
 最近版本新增：备用路由预检查和深度日志、ASN/RIPE 查询、系统 DNS 与备用解析器、IPv6、带 16/32 px 图标的新主窗口、表格中的路由/目标列，以及不误报为用户取消的超时处理。
 

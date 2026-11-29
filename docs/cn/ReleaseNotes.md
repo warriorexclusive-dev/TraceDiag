@@ -5,6 +5,10 @@
 
 TraceDiag 的变更历史。预编译版本发布在 [Releases](https://github.com/warriorexclusive-dev/TraceDiag/releases) 页面。
 
+## 1.9.12
+
+- GUI 表格在 DNS 返回多个 IP 时每个 TTL 只保留一行；有真实 IP 的应答节点优先，无应答的节点在 IP 列显示破折号而不是 0.0.0.0。
+
 ## 1.9.11
 
 - 新增 16/32 px 图标尺寸（默认 32）、深度预检查日志、统计表中的路由/目标列；内部超时不再被误判为用户取消。

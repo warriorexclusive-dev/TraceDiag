@@ -1,3 +1,4 @@
+using System.Net;
 using TraceDiag.Models;
 using TraceDiag.Services;
 using TraceDiag.Tests.TestData;
@@ -38,6 +39,28 @@ public sealed class StatisticsControllerTests
         Assert.Equal(1, controller.RowCount);
         Assert.Equal(2, controller.Count);
         Assert.Equal(2, published![0].Sent);
+    }
+
+    [Fact]
+    public void Replace_KeepsOneRowPerTtlAndPrefersRespondedAddress()
+    {
+        IReadOnlyList<HopStatSnapshot>? published = null;
+        using var controller = new StatisticsController(10, items => published = items);
+        var placeholder = Stat(1) with { Address = IPAddress.Any, Received = 0 };
+        var resolved = Stat(1) with { Address = TestFactories.Address(9), Sent = 2, Received = 2 };
+        controller.Replace([placeholder, resolved]);
+        controller.Flush();
+        Assert.Equal(1, controller.RowCount);
+        Assert.Equal(resolved.Address, Assert.Single(published!).Address);
+    }
+
+    [Fact]
+    public void Replace_KeepsSeparateRowsForDifferentTtls()
+    {
+        using var controller = new StatisticsController(10);
+        controller.Replace([Stat(1), Stat(1) with { Ttl = 2 }]);
+        controller.Flush();
+        Assert.Equal(2, controller.RowCount);
     }
 
     [Fact]

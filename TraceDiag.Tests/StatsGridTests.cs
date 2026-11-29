@@ -1,3 +1,4 @@
+using System.Net;
 using System.Windows.Forms;
 using TraceDiag.Models;
 using TraceDiag.Tests.TestData;
@@ -27,6 +28,23 @@ public sealed class StatsGridTests
         using var grid = StatsGridFactory.Create();
         StatsGridRows.AddRow(grid, CreateSnapshot() with { Asn = "64512" });
         Assert.Equal("64512", grid.Rows[0].Cells[Strings.Ui.ColumnKeyAsn].Value);
+    }
+
+    [Fact]
+    public void AddRow_ShowsDashForUnspecifiedAddress()
+    {
+        using var grid = StatsGridFactory.Create();
+        StatsGridRows.AddRow(grid, CreateSnapshot() with { Address = IPAddress.Any });
+        Assert.Equal(Strings.Ui.Dash, grid.Rows[0].Cells[Strings.Ui.ColumnKeyIp].Value);
+    }
+
+    [Fact]
+    public void AddRow_ShowsRealAddressForRespondedHop()
+    {
+        using var grid = StatsGridFactory.Create();
+        var stat = CreateSnapshot() with { Address = TestFactories.Address(9) };
+        StatsGridRows.AddRow(grid, stat);
+        Assert.Equal(stat.Address.ToString(), grid.Rows[0].Cells[Strings.Ui.ColumnKeyIp].Value);
     }
 
     [Fact]

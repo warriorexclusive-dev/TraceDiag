@@ -79,19 +79,19 @@ dotnet build TraceDiag.slnx -c Release
 dotnet test TraceDiag.slnx -c Release
 ```
 
-**416 回のテスト実行** (`net48` で 268 件の WinForms/コア、`net48` と `net10.0` で各 74 件のコンソール) は、パケットサイズのスケジューラー、ノード統計、ICMP 応答のマッピング、構成、ログ、インターフェイス状態の保存、6 言語すべてのローカライゼーション、コンソール引数の解析、出力形式、診断モジュール、および ICMP、DNS、ロガーのテスト用フェイクを用いた `TraceDiagnosticsService` の完全なライフサイクルをカバーしています。
+**420 回のテスト実行** (`net48` で 272 件の WinForms/コア、`net48` と `net10.0` で各 74 件のコンソール) は、パケットサイズのスケジューラー、ノード統計、ICMP 応答のマッピング、構成、ログ、インターフェイス状態の保存、6 言語すべてのローカライゼーション、コンソール引数の解析、出力形式、診断モジュール、および ICMP、DNS、ロガーのテスト用フェイクを用いた `TraceDiagnosticsService` の完全なライフサイクルをカバーしています。
 
 ## ビルド済みパッケージ
 
-最新リリース: [TraceDiag 1.9.11](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.11)（プレリリース、7 パッケージ）。
+最新リリース: [TraceDiag 1.9.12](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.12)（プレリリース、7 パッケージ）。
 
-- [TraceDiag-1.9.11-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x86.msi)
-- [TraceDiag-1.9.11-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x64.msi)
-- [tracediag_1.9.11_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_amd64.deb)
-- [tracediag_1.9.11_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_arm64.deb)
-- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-install.zip)
-- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-x64.tar.gz)
-- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-arm64.tar.gz)
+- [TraceDiag-1.9.12-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x86.msi)
+- [TraceDiag-1.9.12-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x64.msi)
+- [tracediag_1.9.12_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_amd64.deb)
+- [tracediag_1.9.12_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_arm64.deb)
+- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-install.zip)
+- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-x64.tar.gz)
+- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-arm64.tar.gz)
 
 最近のバージョン：代替ルートの事前チェックと詳細ログ、ASN/RIPE 検索、システム DNS と代替リゾルバー、IPv6、16/32 px アイコンの新しいメイン ウィンドウ、テーブルのルート/対象列、誤キャンセル判定のない期限処理。
 

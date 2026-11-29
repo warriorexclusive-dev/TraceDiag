@@ -102,8 +102,19 @@ internal sealed class StatisticsController : IDisposable
     private void ReplaceItems(IReadOnlyList<HopStatSnapshot> items)
     {
         _items.Clear();
-        _items.AddRange(items);
+        foreach (var item in items) ReplaceOne(item);
     }
+
+    /// <summary>One row per TTL; a real, responding address wins over placeholders.</summary>
+    private void ReplaceOne(HopStatSnapshot stat)
+    {
+        var index = _items.FindIndex(item => item.Ttl == stat.Ttl);
+        if (index < 0) _items.Add(stat);
+        else if (Quality(stat) > Quality(_items[index])) _items[index] = stat;
+    }
+
+    private static int Quality(HopStatSnapshot stat) =>
+        (NetworkAddressPolicy.IsProbeTarget(stat.Address) ? 2 : 0) + (stat.Received > 0 ? 1 : 0);
 
     private void UpsertItem(HopStatSnapshot stat)
     {

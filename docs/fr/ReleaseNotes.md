@@ -6,6 +6,10 @@
 Historique des modifications de TraceDiag. Les versions compilées sont publiées sur la page
 [Releases](https://github.com/warriorexclusive-dev/TraceDiag/releases).
 
+## 1.9.12
+
+- Le tableau GUI ne garde qu une ligne par TTL quand le DNS renvoie plusieurs IP ; un saut ayant répondu avec une adresse réelle est prioritaire, et les sauts sans réponse affichent un tiret au lieu de 0.0.0.0.
+
 ## 1.9.11
 
 - Ajout des tailles d'icônes 16/32 px (32 par défaut), des journaux détaillés du précontrôle, de la route et de la cible dans le tableau ; un délai interne n'est plus signalé comme une annulation utilisateur.

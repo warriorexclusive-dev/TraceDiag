@@ -1,5 +1,6 @@
 using System.Globalization;
 using TraceDiag.Models;
+using TraceDiag.Services;
 using TraceDiag.Services.Diagnostics;
 
 namespace TraceDiag.Ui;
@@ -17,7 +18,7 @@ internal static class StatsGridRows
         Strings.Ui.ColumnKeyHostName => HostName(stat),
         Strings.Ui.ColumnKeyRouteUid => stat.RouteUid <= 0 ? Strings.Ui.Dash : stat.RouteUid.ToString(),
         Strings.Ui.ColumnKeyRouteTarget => string.IsNullOrWhiteSpace(stat.RouteTarget) ? Strings.Ui.Dash : stat.RouteTarget,
-        Strings.Ui.ColumnKeyIp => stat.Address.ToString(),
+        Strings.Ui.ColumnKeyIp => Address(stat),
         Strings.Ui.ColumnKeyAsn => string.IsNullOrWhiteSpace(stat.Asn) ? Strings.Ui.Dash : stat.Asn,
         Strings.Ui.ColumnKeyAvgPing => Average(stat),
         Strings.Ui.ColumnKeyJitter => Metric(stat, stat.JitterMs),
@@ -66,6 +67,9 @@ internal static class StatsGridRows
 
     private static string HostName(HopStatSnapshot stat) =>
         string.IsNullOrWhiteSpace(stat.HostName) ? Strings.T(Strings.Ui.NoDns) : stat.HostName!;
+
+    private static object Address(HopStatSnapshot stat) =>
+        NetworkAddressPolicy.IsProbeTarget(stat.Address) ? stat.Address.ToString() : Strings.Ui.Dash;
 
     private static string Average(HopStatSnapshot stat) => Metric(stat, stat.AvgPingMs);
 

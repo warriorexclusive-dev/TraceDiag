@@ -165,7 +165,7 @@ dotnet build TraceDiag.slnx -c Release
 dotnet test TraceDiag.slnx -c Release
 ```
 
-**416 exécutions de tests** (268 WinForms/noyau sur `net48` et 74 tests console sur `net48` comme sur `net10.0`)
+**420 exécutions de tests** (272 WinForms/noyau sur `net48` et 74 tests console sur `net48` comme sur `net10.0`)
 couvrent le planificateur de tailles de paquets, les statistiques des nœuds, le mappage des
 réponses ICMP, la configuration, la journalisation, la sauvegarde de l'état de l'interface,
 la localisation dans les six langues, l'analyse des arguments de la console, les formats de
@@ -174,15 +174,15 @@ fakes de test pour ICMP, DNS et le journaliseur.
 
 ## Versions prêtes à l'emploi
 
-Dernière version : [TraceDiag 1.9.11](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.11) (pré-version, 7 paquets).
+Dernière version : [TraceDiag 1.9.12](https://github.com/warriorexclusive-dev/TraceDiag/releases/tag/v1.9.12) (pré-version, 7 paquets).
 
-- [TraceDiag-1.9.11-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x86.msi)
-- [TraceDiag-1.9.11-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-1.9.11-x64.msi)
-- [tracediag_1.9.11_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_amd64.deb)
-- [tracediag_1.9.11_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/tracediag_1.9.11_arm64.deb)
-- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-install.zip)
-- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-x64.tar.gz)
-- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.11/TraceDiag-console-linux-arm64.tar.gz)
+- [TraceDiag-1.9.12-x86.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x86.msi)
+- [TraceDiag-1.9.12-x64.msi](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-1.9.12-x64.msi)
+- [tracediag_1.9.12_amd64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_amd64.deb)
+- [tracediag_1.9.12_arm64.deb](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/tracediag_1.9.12_arm64.deb)
+- [TraceDiag-install.zip](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-install.zip)
+- [TraceDiag-console-linux-x64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-x64.tar.gz)
+- [TraceDiag-console-linux-arm64.tar.gz](https://github.com/warriorexclusive-dev/TraceDiag/releases/download/v1.9.12/TraceDiag-console-linux-arm64.tar.gz)
 
 Versions récentes : précontrôle des itinéraires alternatifs avec journaux détaillés, ASN/RIPE, DNS système et alternatif, IPv6, nouvelle fenêtre principale avec icônes 16/32 px, colonnes route/cible et délai sans fausse annulation.
 

@@ -5,6 +5,10 @@
 
 Änderungsverlauf von TraceDiag. Fertige Builds werden auf den Seiten [Releases](https://github.com/warriorexclusive-dev/TraceDiag/releases) veröffentlicht.
 
+## 1.9.12
+
+- Die GUI-Tabelle behält bei mehreren DNS-IPs eine Zeile pro TTL; ein antwortender Hop mit echter Adresse hat Vorrang, Hops ohne Antwort zeigen einen Bindestrich statt 0.0.0.0.
+
 ## 1.9.11
 
 - Icons 16/32 px (Standard 32), Deep-Logs der Routenvorprüfung, Route und Ziel in der Statistiktabelle; ein interner Deadline wird nicht mehr als Benutzerabbruch gemeldet.

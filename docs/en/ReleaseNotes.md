@@ -6,6 +6,10 @@
 The TraceDiag changelog. Prebuilt builds are published on the
 [Releases](https://github.com/warriorexclusive-dev/TraceDiag/releases) page.
 
+## 1.9.12
+
+- GUI table keeps one row per TTL when DNS returns several IPs; a responding hop with a real address wins, and hops without replies show a dash instead of 0.0.0.0.
+
 ## 1.9.11
 
 - Added 16/32 px icon sizes (32 px by default), deep precheck logs, route and target in the stats table; an internal deadline no longer looks like a user cancellation.
